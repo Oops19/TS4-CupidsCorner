@@ -1,0 +1,7 @@
+CupidsCorner v1.0.0 for The Sims 4 v1.120.117 and S4CL v3.17
+Created on 2026-01-01
+v1.0.0
+    Initial version
+'''
+
+
