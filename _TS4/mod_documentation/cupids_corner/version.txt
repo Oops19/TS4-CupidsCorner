@@ -1,7 +1,5 @@
-CupidsCorner v1.0.0 for The Sims 4 v1.121.372 and S4CL v3.20
-Created on 2026-03-16
-v1.0.0
-    Initial version
-'''
-
+CupidsCorner v1.0.1 for The Sims 4 v1.122.218 and S4CL v3.20
+Created on 2026-04-08
+v1.0.1
+    Disabled teen (minors) and non-teen (adults) interactions
 

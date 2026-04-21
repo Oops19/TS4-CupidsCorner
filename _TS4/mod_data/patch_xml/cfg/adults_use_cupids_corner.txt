@@ -10,6 +10,7 @@
                 'xpath': "/I/L[@n='_filter_terms']V[@t='age']U[@n='age']",
                 'delete': [{'tag': 'E'}, ],
                 'add': [{'tag': 'E', 'attrib': {'n': 'min_value'}, 'text': 'TEEN'}, ],  # default: YOUNGADULT
+                'add': [{'tag': 'E', 'attrib': {'n': 'max_value'}, 'text': 'TEEN'}, ],
             },
         },
     },

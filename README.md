@@ -1,50 +1,20 @@
-# 💖 TS4 - Cupid's Corner (for Lovestruck)
+# 💖 TS4 - Cupid's Corner (Lovestruck DLC)
 This mod is a simple unlock mod that allows teen Sims to access Cupid’s Corner,
-an app originally targeted at adult Sims. 
-In‑game, this is completely safe: Sims of all ages can use it without any negative consequences.
-It’s meant to expand storytelling options and give younger Sims more freedom in their social lives.
+an app targeted at adult Sims.
+For adult sims nothing changes, they can still search for 'young adult', 'adult' and/or 'elder' sims. 
+
+Teen sims can search for other teen sims and to date them.
+The UI still shows the option to select 'young adult', 'adult' and/or 'elder' sims while this has no effect. 
 
 ## 🛠 Requirements
 This mod requires TS4 Patch‑XML to function.
 
-## 🎮 In-Game Context
-Cupid’s Corner is just another app in The Sims 4.
-Unlocking it for teens lets you explore more romantic or social scenarios.
-There are no risks, no inappropriate content, and no penalties in the game world.
-
-# ⚠️ Real‑Life Warning
-While this mod is safe in The Sims 4, real life is very different. Apps and websites designed for adults often involve serious risks for anyone under 18 — and even for young adults under 25. 
-Please read carefully:
-* Legal Risks:
-  * Many countries have strict age restrictions on dating apps.
-  Using them underage can break the law and lead to serious consequences.
-* Security Risks:
-  * Real dating apps expose personal information (location, photos, contact details).
-  * Predators and scammers actively target younger users.
-  * Once shared, data can’t be taken back - it may be misused or sold.
-
-* Psychological Risks:
-  * Teens and young adults are more vulnerable to manipulation, pressure, and exploitation. 
-  * Online interactions can feel safe but lead to harmful real‑world situations.
-
-## 🚫 Important Reminder
-* Do not try to replicate this mod in real life.
-* Just because it works fine in The Sims 4 doesn’t mean it’s safe outside the game.
-* If you are under 18, please avoid adult‑targeted apps entirely.
-* Protect your privacy, your safety, and your future.
-
-## ✅ Safe Fun
-This mod is purely for storytelling and gameplay variety in The Sims 4.
-Enjoy the expanded options for your Sims, but keep the boundary clear:
-* In‑game = safe fantasy.
-* Real life = serious risks.
-* 
 ---
 
 # 📝 Addendum
 
 ## 🔄 Game compatibility
-This mod has been tested with `The Sims 4` 1.121.372, S4CL 3.20, TS4Lib 0.3.42.
+This mod has been tested with `The Sims 4` 1.122.218, S4CL 3.20, TS4Lib 0.3.42.
 It is expected to remain compatible with future releases of TS4, S4CL, and TS4Lib.
 
 ## 📦 Dependencies

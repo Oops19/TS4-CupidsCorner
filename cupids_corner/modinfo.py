@@ -28,10 +28,12 @@ class ModInfo(CommonModInfo):
 
     @property
     def _version(self) -> str:
-        return '1.0.0'
+        return '1.0.1'
 
 
 r'''
+v1.0.1
+    Disabled teen (minors) and non-teen (adults) interactions
 v1.0.0
     Initial version
 '''
